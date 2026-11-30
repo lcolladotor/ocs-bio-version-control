@@ -4,7 +4,7 @@
 
 ### [Useful Links](https://opencasestudies.github.io/ocs-bio-version-control/)
 
--   HTML: <https://opencasestudies.github.io/ocs-bio-version-control/>
+-   HTML: <https://www.opencasestudies.org/ocs-bio-version-control/>
 -   GitHub:
     <https://github.com/opencasestudies/ocs-bio-version-control>
 
